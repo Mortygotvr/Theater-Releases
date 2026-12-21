@@ -5,6 +5,8 @@ Plugins for OBS Studio on Windows. They turn stream events into effects on your 
 | Plugin | What it does |
 |---|---|
 | **Theater Scene** | Redeems that hit your avatar's real outline (throwables, water, fire, lightning, reactions, Lua redeems), poses, the Scene Studio, Rhai chat and alerts, and docks. |
+| **Theater Puppet** | Your 3D avatar (GLB) as an OBS source, tracked by your phone, webcam or VR, with microphone lipsync, styles and animations. |
+| **Theater Buttons** | Your own buttons in an OBS dock, each with a keyboard shortcut if you like: scenes, redeems and Theater Puppet's tracking profiles. Needs Theater Scene. |
 | **Theater Reader** | Reads Twitch, Kick and YouTube chat and alerts inside OBS, for Theater Scene and the Control Panel. |
 | **Theater Control Panel** | Triggers, commands and modules in an OBS dock, and the Theater Web Source, which replaces Browser Source. Its **Convert Browser Sources…** tool (in the 🎭 Theater menu) switches your existing Browser Sources over, keeping their settings. |
 
@@ -26,7 +28,7 @@ Run the installer again any time to update. Your settings are never touched.
 
 ## Releases
 
-Each plugin's versions are released here, tagged `<plugin>-v<version>`: `theater-scene-v…`, `theater-reader-v…`, `theater-control-panel-v…` and `theater-installer-v…`. They're pre-releases while Theater is at 0.x.
+Each plugin's versions are released here, tagged `<plugin>-v<version>`: `theater-scene-v…`, `theater-puppet-v…`, `theater-buttons-v…`, `theater-reader-v…`, `theater-control-panel-v…` and `theater-installer-v…`. They're pre-releases while Theater is at 0.x.
 
 ## License
 
